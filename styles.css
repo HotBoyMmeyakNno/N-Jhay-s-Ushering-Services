@@ -1,0 +1,35 @@
+body{
+    background-color: black;
+}
+h1, h2 {
+    color: #FFD700;
+    text-align: center;
+}
+
+div{
+    color: white;
+    display:flex;
+    justify-content: center;
+    gap: 20px;
+}
+a {
+    color: white;
+}
+
+a:hover {
+    color: #FFD700;
+}
+
+.main {
+    text-align: center;
+   justify-content: center;
+    max-width: 700px;
+    width: 100%;
+}
+
+footer {
+    background-color: gray;
+    text-align: center;
+    padding: 10px;
+   
+}

@@ -1,0 +1,50 @@
+body{
+    background-color: black;
+}
+
+h1, p {
+    color: white;
+}
+
+div, p{
+    color: white;
+    display: flex;
+    justify-content: center;
+    
+}
+
+div {
+    gap: 25px;
+}
+
+a {
+    color: white;
+}
+
+a:hover {
+    color: #FFD700;
+}
+
+#green {
+    color: green;
+}
+
+#gmail {
+    color:aqua, red, yellow, green;
+}
+
+#blue {
+    color: dodgerblue;
+}
+
+#pink {
+    color: deeppink;
+}
+
+footer {
+    background-color: gray;
+    height: 100px;
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+}
